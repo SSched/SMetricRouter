@@ -1,0 +1,22 @@
+{"chat_id": 101, "parent_chat_id": -1, "timestamp": 0.0, "input_length": 1024, "output_length": 64, "type": "chat", "turn": 1, "hash_ids": [1000, 1]}
+{"chat_id": 102, "parent_chat_id": -1, "timestamp": 0.8, "input_length": 1024, "output_length": 128, "type": "chat", "turn": 1, "hash_ids": [1000, 2]}
+{"chat_id": 103, "parent_chat_id": -1, "timestamp": 1.5, "input_length": 512, "output_length": 32, "type": "chat", "turn": 1, "hash_ids": [1000]}
+{"chat_id": 104, "parent_chat_id": -1, "timestamp": 2.0, "input_length": 1300, "output_length": 200, "type": "chat", "turn": 1, "hash_ids": [1000, 6]}
+{"chat_id": 105, "parent_chat_id": -1, "timestamp": 3.2, "input_length": 900, "output_length": 50, "type": "chat", "turn": 1, "hash_ids": [1000, 8]}
+{"chat_id": 106, "parent_chat_id": -1, "timestamp": 5.0, "input_length": 1024, "output_length": 64, "type": "chat", "turn": 1, "hash_ids": [1000, 9], "session_id": "sess-explicit-6"}
+{"chat_id": 107, "parent_chat_id": 999, "timestamp": 6.0, "input_length": 1536, "output_length": 64, "type": "tool", "turn": 2, "hash_ids": [1000, 10, 11]}
+{"chat_id": 108, "parent_chat_id": -1, "timestamp": 7.5, "input_length": 1024, "output_length": 64, "type": "chat", "turn": 1, "hash_ids": [1000, 12], "custom_tag": "golden"}
+{"chat_id": 109, "parent_chat_id": -1, "timestamp": 9.0, "input_length": 1024, "output_length": 512, "type": "chat", "turn": 1, "hash_ids": [1000, 13]}
+{"chat_id": 110, "parent_chat_id": 102, "timestamp": 12.5, "input_length": 2048, "output_length": 256, "type": "tool", "turn": 2, "hash_ids": [1000, 2, 3, 4], "time_to_parent_chat": 4.2}
+{"chat_id": 111, "parent_chat_id": 104, "timestamp": 20.0, "input_length": 1800, "output_length": 100, "type": "tool", "turn": 2, "hash_ids": [1000, 6, 7], "time_to_parent_chat": 2.1}
+{"chat_id": 112, "parent_chat_id": 109, "timestamp": 25.0, "input_length": 3072, "output_length": 512, "type": "tool", "turn": 2, "hash_ids": [1000, 13, 14, 15, 16, 17], "time_to_parent_chat": 1.0}
+{"chat_id": 113, "parent_chat_id": -1, "timestamp": 26.0, "input_length": 2048, "output_length": 64, "type": "chat", "turn": 1, "hash_ids": [1000, 22, 23, 24]}
+{"chat_id": 114, "parent_chat_id": 112, "timestamp": 47.0, "input_length": 4096, "output_length": 256, "type": "tool", "turn": 3, "hash_ids": [1000, 13, 14, 15, 16, 17, 18, 19], "time_to_parent_chat": 0.6}
+{"chat_id": 115, "parent_chat_id": -1, "timestamp": 48.0, "input_length": 1024, "output_length": 32, "type": "tool", "turn": 1, "hash_ids": [1000, 25]}
+{"chat_id": 116, "parent_chat_id": 114, "timestamp": 61.0, "input_length": 4608, "output_length": 512, "type": "tool", "turn": 4, "hash_ids": [1000, 13, 14, 15, 16, 17, 18, 19, 20], "time_to_parent_chat": 0.9}
+{"chat_id": 117, "parent_chat_id": -1, "timestamp": 63.0, "input_length": 1024, "output_length": 128, "type": "chat", "turn": 1, "hash_ids": [1000, 26]}
+{"chat_id": 118, "parent_chat_id": 110, "timestamp": 33.0, "input_length": 2560, "output_length": 128, "type": "chat", "turn": 3, "hash_ids": [1000, 2, 3, 4, 5], "time_to_parent_chat": 6.7}
+{"chat_id": 119, "parent_chat_id": -1, "timestamp": 70.0, "input_length": 2048, "output_length": 64, "type": "chat", "turn": 1, "hash_ids": [1000, 22, 23, 28]}
+{"chat_id": 120, "parent_chat_id": 116, "timestamp": 82.0, "input_length": 5120, "output_length": 1024, "type": "chat", "turn": 5, "hash_ids": [1000, 13, 14, 15, 16, 17, 18, 19, 20, 21], "time_to_parent_chat": 1.4}
+{"chat_id": 121, "parent_chat_id": 117, "timestamp": 90.0, "input_length": 1536, "output_length": 64, "type": "chat", "turn": 2, "hash_ids": [1000, 26, 27]}
+{"chat_id": 122, "parent_chat_id": -1, "timestamp": 110.0, "input_length": 1024, "output_length": 16, "type": "chat", "turn": 1, "hash_ids": [1000, 29]}

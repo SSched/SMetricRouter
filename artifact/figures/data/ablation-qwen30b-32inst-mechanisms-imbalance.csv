@@ -1,0 +1,201 @@
+rung_idx,arm,label,window_idx,imbalance
+0,smetric-always-stick-lmetric-spill,Session-Sticky,0,2.507216
+0,smetric-always-stick-lmetric-spill,Session-Sticky,1,2.073836
+0,smetric-always-stick-lmetric-spill,Session-Sticky,2,3.366558
+0,smetric-always-stick-lmetric-spill,Session-Sticky,3,3.212440
+0,smetric-always-stick-lmetric-spill,Session-Sticky,4,2.508208
+0,smetric-always-stick-lmetric-spill,Session-Sticky,5,2.174679
+0,smetric-always-stick-lmetric-spill,Session-Sticky,6,2.729851
+0,smetric-always-stick-lmetric-spill,Session-Sticky,7,2.005027
+0,smetric-always-stick-lmetric-spill,Session-Sticky,8,1.903727
+0,smetric-always-stick-lmetric-spill,Session-Sticky,9,3.019560
+0,smetric-always-stick-lmetric-spill,Session-Sticky,10,1.984552
+0,smetric-always-stick-lmetric-spill,Session-Sticky,11,2.185163
+0,smetric-always-stick-lmetric-spill,Session-Sticky,12,1.994841
+0,smetric-always-stick-lmetric-spill,Session-Sticky,13,2.232269
+0,smetric-always-stick-lmetric-spill,Session-Sticky,14,2.611006
+0,smetric-always-stick-lmetric-spill,Session-Sticky,15,1.877375
+0,smetric-always-stick-lmetric-spill,Session-Sticky,16,1.779426
+0,smetric-always-stick-lmetric-spill,Session-Sticky,17,2.102988
+0,smetric-always-stick-lmetric-spill,Session-Sticky,18,2.165466
+0,smetric-always-stick-lmetric-spill,Session-Sticky,19,2.173596
+0,smetric-always-stick-lmetric-spill,Session-Sticky,20,2.255580
+0,smetric-always-stick-lmetric-spill,Session-Sticky,21,1.967809
+0,smetric-always-stick-lmetric-spill,Session-Sticky,22,2.370550
+0,smetric-always-stick-lmetric-spill,Session-Sticky,23,2.384723
+0,smetric-always-stick-lmetric-spill,Session-Sticky,24,2.529372
+0,smetric-always-stick-lmetric-spill,Session-Sticky,25,2.088620
+0,smetric-always-stick-lmetric-spill,Session-Sticky,26,1.660042
+0,smetric-always-stick-lmetric-spill,Session-Sticky,27,1.373995
+0,smetric-always-stick-lmetric-spill,Session-Sticky,28,2.383829
+0,smetric-always-stick-lmetric-spill,Session-Sticky,29,1.874364
+0,smetric-always-stick-lmetric-spill,Session-Sticky,30,2.176588
+0,smetric-always-stick-lmetric-spill,Session-Sticky,31,2.097226
+0,smetric-always-stick-lmetric-spill,Session-Sticky,32,2.160312
+0,smetric-always-stick-lmetric-spill,Session-Sticky,33,1.990029
+0,smetric-always-stick-lmetric-spill,Session-Sticky,34,1.814143
+0,smetric-always-stick-lmetric-spill,Session-Sticky,35,2.126457
+0,smetric-always-stick-lmetric-spill,Session-Sticky,36,1.897182
+0,smetric-always-stick-lmetric-spill,Session-Sticky,37,1.813257
+0,smetric-always-stick-lmetric-spill,Session-Sticky,38,1.915617
+0,smetric-always-stick-lmetric-spill,Session-Sticky,39,1.871708
+1,smetric,"affinity, relative test",0,1.654252
+1,smetric,"affinity, relative test",1,1.761740
+1,smetric,"affinity, relative test",2,1.843785
+1,smetric,"affinity, relative test",3,1.885737
+1,smetric,"affinity, relative test",4,1.870577
+1,smetric,"affinity, relative test",5,1.917402
+1,smetric,"affinity, relative test",6,2.107998
+1,smetric,"affinity, relative test",7,1.602040
+1,smetric,"affinity, relative test",8,1.886218
+1,smetric,"affinity, relative test",9,1.911171
+1,smetric,"affinity, relative test",10,2.181815
+1,smetric,"affinity, relative test",11,2.605160
+1,smetric,"affinity, relative test",12,2.106116
+1,smetric,"affinity, relative test",13,1.727029
+1,smetric,"affinity, relative test",14,2.101439
+1,smetric,"affinity, relative test",15,1.920368
+1,smetric,"affinity, relative test",16,1.895000
+1,smetric,"affinity, relative test",17,2.071285
+1,smetric,"affinity, relative test",18,1.836596
+1,smetric,"affinity, relative test",19,3.010155
+1,smetric,"affinity, relative test",20,1.970241
+1,smetric,"affinity, relative test",21,2.941024
+1,smetric,"affinity, relative test",22,2.712003
+1,smetric,"affinity, relative test",23,2.090893
+1,smetric,"affinity, relative test",24,1.854508
+1,smetric,"affinity, relative test",25,2.843400
+1,smetric,"affinity, relative test",26,2.455712
+1,smetric,"affinity, relative test",27,1.940183
+1,smetric,"affinity, relative test",28,2.372430
+1,smetric,"affinity, relative test",29,1.807997
+1,smetric,"affinity, relative test",30,2.161011
+1,smetric,"affinity, relative test",31,2.288880
+1,smetric,"affinity, relative test",32,3.222947
+1,smetric,"affinity, relative test",33,2.301239
+1,smetric,"affinity, relative test",34,1.910086
+1,smetric,"affinity, relative test",35,1.567139
+1,smetric,"affinity, relative test",36,1.856720
+1,smetric,"affinity, relative test",37,1.667304
+1,smetric,"affinity, relative test",38,1.960127
+1,smetric,"affinity, relative test",39,2.413306
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,0,1.556354
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,1,1.773104
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,2,2.347650
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,3,2.103441
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,4,1.598520
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,5,1.618039
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,6,1.545120
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,7,1.748505
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,8,1.778101
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,9,2.052794
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,10,1.608746
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,11,1.412063
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,12,1.713326
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,13,1.606667
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,14,2.212514
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,15,1.382612
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,16,1.826235
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,17,1.504713
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,18,1.658017
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,19,1.914653
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,20,2.915421
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,21,2.901272
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,22,2.563285
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,23,2.153657
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,24,1.930282
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,25,1.641932
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,26,1.631448
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,27,1.604555
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,28,1.370776
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,29,1.461843
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,30,1.475528
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,31,1.888235
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,32,1.606290
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,33,2.000617
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,34,1.464975
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,35,1.964173
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,36,1.564656
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,37,1.992783
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,38,1.560542
+2,smetric-budget-gate-lmetric-spill-d5200,+conditional affinity,39,1.554754
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,0,2.133558
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,1,1.623507
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,2,2.260934
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,3,1.714597
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,4,1.880043
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,5,1.600829
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,6,2.084171
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,7,1.575593
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,8,1.534531
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,9,1.679955
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,10,1.885563
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,11,1.535084
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,12,1.761947
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,13,1.759111
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,14,2.168323
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,15,1.556843
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,16,1.706495
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,17,1.766589
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,18,2.474632
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,19,2.149051
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,20,2.537894
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,21,1.745210
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,22,2.005467
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,23,2.102604
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,24,1.507898
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,25,1.814487
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,26,1.430571
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,27,1.704407
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,28,1.530449
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,29,1.648205
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,30,1.785295
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,31,1.426131
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,32,1.552603
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,33,1.755059
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,34,1.678152
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,35,1.447099
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,36,1.375241
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,37,1.549859
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,38,1.437965
+3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware,39,1.510602
+4,smetric-attention-contract-safe,+attention pricing,0,2.030798
+4,smetric-attention-contract-safe,+attention pricing,1,1.669256
+4,smetric-attention-contract-safe,+attention pricing,2,1.764578
+4,smetric-attention-contract-safe,+attention pricing,3,2.094847
+4,smetric-attention-contract-safe,+attention pricing,4,1.838318
+4,smetric-attention-contract-safe,+attention pricing,5,1.650947
+4,smetric-attention-contract-safe,+attention pricing,6,1.843057
+4,smetric-attention-contract-safe,+attention pricing,7,1.980167
+4,smetric-attention-contract-safe,+attention pricing,8,1.687104
+4,smetric-attention-contract-safe,+attention pricing,9,1.556870
+4,smetric-attention-contract-safe,+attention pricing,10,2.069955
+4,smetric-attention-contract-safe,+attention pricing,11,1.699703
+4,smetric-attention-contract-safe,+attention pricing,12,1.748414
+4,smetric-attention-contract-safe,+attention pricing,13,2.016807
+4,smetric-attention-contract-safe,+attention pricing,14,2.032743
+4,smetric-attention-contract-safe,+attention pricing,15,1.846890
+4,smetric-attention-contract-safe,+attention pricing,16,1.891128
+4,smetric-attention-contract-safe,+attention pricing,17,2.060314
+4,smetric-attention-contract-safe,+attention pricing,18,1.933375
+4,smetric-attention-contract-safe,+attention pricing,19,1.933975
+4,smetric-attention-contract-safe,+attention pricing,20,2.001897
+4,smetric-attention-contract-safe,+attention pricing,21,1.808862
+4,smetric-attention-contract-safe,+attention pricing,22,1.773303
+4,smetric-attention-contract-safe,+attention pricing,23,1.816830
+4,smetric-attention-contract-safe,+attention pricing,24,1.688458
+4,smetric-attention-contract-safe,+attention pricing,25,1.903098
+4,smetric-attention-contract-safe,+attention pricing,26,2.223355
+4,smetric-attention-contract-safe,+attention pricing,27,1.598322
+4,smetric-attention-contract-safe,+attention pricing,28,1.259936
+4,smetric-attention-contract-safe,+attention pricing,29,1.374396
+4,smetric-attention-contract-safe,+attention pricing,30,1.578088
+4,smetric-attention-contract-safe,+attention pricing,31,1.591592
+4,smetric-attention-contract-safe,+attention pricing,32,1.967918
+4,smetric-attention-contract-safe,+attention pricing,33,1.867065
+4,smetric-attention-contract-safe,+attention pricing,34,1.379653
+4,smetric-attention-contract-safe,+attention pricing,35,2.093115
+4,smetric-attention-contract-safe,+attention pricing,36,1.676410
+4,smetric-attention-contract-safe,+attention pricing,37,1.786459
+4,smetric-attention-contract-safe,+attention pricing,38,2.056238
+4,smetric-attention-contract-safe,+attention pricing,39,2.426242

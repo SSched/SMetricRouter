@@ -1,0 +1,52 @@
+[project]
+name = "ssched"
+version = "0.1.0"
+description = "Trace-driven test framework for session-centric global scheduling of LLM serving clusters"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Gahow Wang", email = "gahow.wang@gmail.com" }]
+keywords = ["llm-serving", "scheduling", "trace-replay", "vllm"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "httpx>=0.28",
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "redis>=5.0",
+    "numpy>=1.24",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+ssched = "ssched.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+# Only the llm-d predicted-latency baseline needs a gradient-boosting
+# library: it ports that arm's online-trained TTFT/TPOT predictor.
+latency-predictor = ["xgboost>=2.0"]
+# Only the codex SWE-Bench-Pro importer needs a tokenizer: that source
+# ships conversation TEXT, so lengths and block hashes come from
+# tokenizing it with the served model's vocabulary.
+codex-trace = ["tokenizers>=0.20"]
+# Only paper figure reproduction needs matplotlib and pandas.
+figures = ["matplotlib>=3.8", "pandas>=2.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ssched"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

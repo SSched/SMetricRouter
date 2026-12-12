@@ -1,0 +1,6 @@
+key,rate,arm,gpu_hit_pct,store_hit_pct,total_hit_pct
+ali,r8,ali,70.21,4.69,74.91
+llmd,r8,llm-d-session-load,69.74,5.05,74.79
+linear,r8,load-balance-requests,11.53,59.13,70.66
+Session-Sticky,r9,smetric-always-stick-lmetric-spill,66.80,5.14,71.95
++conditional affinity,r9,smetric-budget-gate-lmetric-spill-d5200,58.13,14.69,72.82

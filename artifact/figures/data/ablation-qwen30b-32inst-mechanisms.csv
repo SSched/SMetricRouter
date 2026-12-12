@@ -1,0 +1,35 @@
+panel,setup,rate,rung_idx,arm,label,metric,value,attainment_pct,gpu_hit_pct,store_hit_pct,long_att_pct,short_att_pct,tpot_p90_ms
+a,30B-PD,9,0,smetric-always-stick-lmetric-spill,basic session-centric,good_output_tps,1530.8,72.95,66.8,5.14,74.92,72.85,23.35
+a,30B-PD,9,1,smetric,+load-aware migration,good_output_tps,1665.3,71.76,67.89,5.51,83.01,71.16,20.27
+a,30B-PD,9,2,smetric-budget-gate-lmetric-spill-d5200,deadline check alone,good_output_tps,1683.0,81.51,58.13,14.69,79.23,81.63,20.31
+a,30B-PD,9,3,smetric-budget-gate-lmetric-spill-d5200-contract-safe,+SLO-aware migration,good_output_tps,1785.2,83.75,57.52,15.22,85.9,83.64,18.51
+a,30B-PD,9,4,smetric-attention-contract-safe,+improved load model,good_output_tps,1860.3,84.19,56.43,16.78,91.35,83.81,18.94
+b,30B-PO,14,0,smetric-always-stick-lmetric-spill,basic session-centric,good_prompt_ktps,150.8,56.7,60.56,4.43,,,
+b,30B-PO,14,1,smetric,+load-aware migration,good_prompt_ktps,192.8,64.55,64.75,5.73,,,
+b,30B-PO,14,2,smetric-budget-gate-lmetric-spill-d7000,deadline check alone,good_prompt_ktps,237.9,73.54,43.34,27.42,,,
+b,30B-PO,14,3,smetric-budget-gate-lmetric-spill-d7000-store-rescue,+SLO-aware migration,good_prompt_ktps,240.5,73.6,42.68,28.18,,,
+b,30B-PO,14,4,smetric-attention-store-rescue,+improved load model,good_prompt_ktps,245.1,72.71,42.71,28.31,,,
+a-aux,30B-PD,9,0,lmetric,LMetric,good_output_tps,1615.1,80.68,41.53,30.24,79.74,80.73,20.45
+a-aux,30B-PD,9,1,smetric-budget-gate-lmetric-spill,conditional affinity at the token-unit drain fit 2300 -- a tighter gate,good_output_tps,1689.6,81.72,54.38,17.67,79.74,81.83,20.36
+a-aux,30B-PD,9,2,smetric-attention-lmetric-spill-isogate,attention pricing without the placement rule -- tight gate,good_output_tps,1687.4,82.31,53.63,18.87,82.47,82.3,19.05
+a-aux,30B-PD,9,3,smetric-attention-lmetric-spill,attention pricing without the placement rule -- shipped gate,good_output_tps,1656.3,81.38,56.96,15.5,78.32,81.54,21.32
+a-aux,30B-PD,9,4,smetric-budget-gate-lmetric-spill-contract-safe,placement rule on token pricing at the tighter gate,good_output_tps,1846.4,83.08,55.0,17.76,90.06,82.72,19.51
+a-aux,30B-PD,9,5,smetric-session-lmetric-spill,affinity under the relative test with a cache-aware spill (collapse),good_output_tps,0.0,0.03,2.24,14.59,0.0,0.03,384.35
+b-aux,30B-PO,14,0,lmetric,LMetric,good_prompt_ktps,201.3,61.04,21.08,47.54,,,
+b-aux,30B-PO,14,1,smetric-budget-gate-lmetric-spill,conditional affinity at the token-unit drain fit 2300 -- a tighter gate,good_prompt_ktps,226.0,69.39,33.27,36.33,,,
+b-aux,30B-PO,14,2,smetric-attention-cost-isogate,attention pricing without the placement rule -- tight gate,good_prompt_ktps,229.1,72.9,58.39,13.19,,,
+b-aux,30B-PO,14,3,smetric-attention-cost,attention pricing without the placement rule -- shipped gate,good_prompt_ktps,231.4,72.28,58.04,13.76,,,
+b-aux,30B-PO,14,4,smetric-attention-store-priced,global tier priced on every decision rather than as a last resort,good_prompt_ktps,226.3,65.34,30.68,39.25,,,
+b-aux,30B-PO,14,5,smetric-session-lmetric-spill,affinity under the relative test with a cache-aware spill,good_prompt_ktps,193.9,64.98,64.87,5.7,,,
+a-loo,30B-PD,9,0,smetric-attention-contract-safe-gammainf,-deadline condition (gamma=inf),good_output_tps,1778.7,77.67,67.28,5.87,91.23,76.96,17.68
+a-loo,30B-PD,9,1,smetric-attention-contract-safe-hit0,-cache-alive condition,good_output_tps,1832.0,82.94,55.99,16.4,91.32,82.5,19.51
+a-loo,30B-PD,9,2,smetric-attention-contract-safe-gamma0,-sticking (gamma=0),good_output_tps,1783.0,82.56,42.45,28.96,89.58,82.2,19.37
+a-loo,30B-PD,9,3,smetric-attention-lmetric-spill,-SLO-aware placement,good_output_tps,1656.3,81.38,56.96,15.5,78.32,81.54,21.32
+a-loo,30B-PD,9,4,smetric-budget-gate-lmetric-spill-d5200-contract-safe,-attention pricing,good_output_tps,1785.2,83.75,57.52,15.22,85.9,83.64,18.51
+a-loo,30B-PD,9,5,smetric-attention-contract-safe-workonly-spill,-spill stream factor,good_output_tps,1536.0,78.43,60.7,11.32,71.2,78.81,26.61
+b-loo,30B-PO,14,0,smetric-attention-store-rescue-gammainf,-deadline condition (gamma=inf; also disables the fetch),good_prompt_ktps,181.1,61.63,65.97,3.89,,,
+b-loo,30B-PO,14,1,smetric-attention-store-rescue-hit0,-cache-alive condition (rep 1),good_prompt_ktps,232.8,67.57,39.99,30.49,,,
+b-loo,30B-PO,14,2,smetric-attention-cost-gamma0,-sticking (gamma=0; paired against -fetch),good_prompt_ktps,230.0,73.44,58.14,13.25,,,
+b-loo,30B-PO,14,3,smetric-attention-cost,-SLO-aware placement,good_prompt_ktps,231.4,72.28,58.04,13.76,,,
+b-loo,30B-PO,14,4,smetric-budget-gate-lmetric-spill-d7000-store-rescue,-attention pricing,good_prompt_ktps,240.5,73.6,42.68,28.18,,,
+b-loo,30B-PO,14,5,smetric-attention-store-rescue-lmetric-spill,+spill stream factor,good_prompt_ktps,231.6,68.19,32.92,37.07,,,

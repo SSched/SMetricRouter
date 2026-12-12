@@ -1,0 +1,190 @@
+ssched-30B-PD:
+  policy: smetric
+  params:
+    budget_gamma: 1.0
+    contract_safe: true
+    drain_tps: 21400
+    fallback: lmetric_attention
+    gate: budget_attention
+    slo_base_s: 1.0
+    slo_input_tokens_per_s: 8000
+    slo_tpot_s: 0.02
+lmetric:
+  policy: lmetric
+company-y:
+  policy: ali
+llmd-session:
+  policy: llmd_session_load
+llmd-slo-30B-PD:
+  policy: llmd_predicted_latency
+  params:
+    slo_tpot_s: 0.02
+    streaming_mode: true
+preble:
+  policy: aibrix_preble
+load-balance:
+  policy: load_balance_requests
+ssched-30B-PO:
+  policy: smetric
+  params:
+    budget_gamma: 1.0
+    drain_tps: 21400
+    fallback: prefill_work_attention
+    gate: budget_attention
+    store_load_tps: 162000
+    store_rescue: true
+dynamo:
+  policy: dynamo_prefill_router
+  params:
+    host_cache_hit_weight: 0.0
+llmd-slo-30B-PO:
+  policy: llmd_predicted_latency
+ssched-30B-PO-no-store:
+  policy: smetric
+  params:
+    budget_gamma: 1.0
+    drain_tps: 21400
+    fallback: prefill_work_attention
+    gate: budget_attention
+ssched-codex:
+  policy: smetric
+  params:
+    drain_tps: 25500
+    gate: budget_attention
+    service_fixed_s: 0.28
+    service_time_routing: true
+    store_load_tps: 150000
+ssched-codex-no-store:
+  policy: smetric
+  params:
+    drain_tps: 25500
+    gate: budget_attention
+    service_fixed_s: 0.28
+    service_time_routing: true
+    store_load_tps: 150000
+    store_shadow: false
+ssched-235B-PD:
+  policy: smetric
+  params:
+    attention_l_eq: 13568
+    budget_gamma: 1.0
+    contract_safe: true
+    drain_tps: 13100
+    fallback: lmetric_attention
+    gate: budget_attention
+    slo_base_s: 1.0
+    slo_input_tokens_per_s: 8000
+    slo_tpot_s: 0.033
+llmd-slo-235B-PD:
+  policy: llmd_predicted_latency
+  params:
+    slo_tpot_s: 0.033
+    streaming_mode: true
+basic:
+  policy: smetric
+  params:
+    fallback: lmetric
+    hit_ratio: 0.0
+    overload: inf
+load-aware:
+  policy: smetric
+slo-aware-30B-PD:
+  policy: smetric
+  params:
+    budget_gamma: 1.0
+    contract_safe: true
+    drain_tps: 5200
+    fallback: lmetric
+    gate: budget
+    slo_base_s: 1.0
+    slo_input_tokens_per_s: 8000
+    slo_tpot_s: 0.02
+slo-aware-30B-PO:
+  policy: smetric
+  params:
+    budget_gamma: 1.0
+    drain_tps: 7000
+    fallback: lmetric
+    gate: budget
+    store_load_tps: 162000
+    store_rescue: true
+slack-0-30B-PD:
+  policy: smetric
+  params:
+    budget_gamma: 0
+    contract_safe: true
+    drain_tps: 21400
+    fallback: lmetric_attention
+    gate: budget_attention
+    slo_base_s: 1.0
+    slo_input_tokens_per_s: 8000
+    slo_tpot_s: 0.02
+slack-0.5-30B-PD:
+  policy: smetric
+  params:
+    budget_gamma: 0.5
+    contract_safe: true
+    drain_tps: 21400
+    fallback: lmetric_attention
+    gate: budget_attention
+    slo_base_s: 1.0
+    slo_input_tokens_per_s: 8000
+    slo_tpot_s: 0.02
+slack-2.0-30B-PD:
+  policy: smetric
+  params:
+    budget_gamma: 2.0
+    contract_safe: true
+    drain_tps: 21400
+    fallback: lmetric_attention
+    gate: budget_attention
+    slo_base_s: 1.0
+    slo_input_tokens_per_s: 8000
+    slo_tpot_s: 0.02
+slack-inf-30B-PD:
+  policy: smetric
+  params:
+    budget_gamma: inf
+    contract_safe: true
+    drain_tps: 21400
+    fallback: lmetric_attention
+    gate: budget_attention
+    slo_base_s: 1.0
+    slo_input_tokens_per_s: 8000
+    slo_tpot_s: 0.02
+hit-ratio-0-30B-PD:
+  policy: smetric
+  params:
+    budget_gamma: 1.0
+    contract_safe: true
+    drain_tps: 21400
+    fallback: lmetric_attention
+    gate: budget_attention
+    hit_ratio: 0.0
+    slo_base_s: 1.0
+    slo_input_tokens_per_s: 8000
+    slo_tpot_s: 0.02
+hit-ratio-0.25-30B-PD:
+  policy: smetric
+  params:
+    budget_gamma: 1.0
+    contract_safe: true
+    drain_tps: 21400
+    fallback: lmetric_attention
+    gate: budget_attention
+    hit_ratio: 0.25
+    slo_base_s: 1.0
+    slo_input_tokens_per_s: 8000
+    slo_tpot_s: 0.02
+hit-ratio-0.75-30B-PD:
+  policy: smetric
+  params:
+    budget_gamma: 1.0
+    contract_safe: true
+    drain_tps: 21400
+    fallback: lmetric_attention
+    gate: budget_attention
+    hit_ratio: 0.75
+    slo_base_s: 1.0
+    slo_input_tokens_per_s: 8000
+    slo_tpot_s: 0.02

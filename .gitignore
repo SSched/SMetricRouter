@@ -1,0 +1,44 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build and coverage artifacts
+build/
+dist/
+*.egg-info/
+.coverage
+.coverage.*
+htmlcov/
+
+# Runtime artifacts
+outputs/
+results/
+/.tmp/
+*.log
+*.pid
+
+# Local configuration and editor state
+.env
+.env.*
+!.env.example
+.claude/
+.codex/
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Local trace workspace
+/traces/
+
+# Artifact trace rungs: materialized from the two bundled *.jsonl.xz base
+# archives with artifact/traces/prepare_traces.py and verified against
+# artifact/traces/SHA256SUMS.  Only the two .jsonl.xz archives are tracked;
+# the unpacked .jsonl rungs are not.
+/artifact/traces/*.jsonl
+/artifact/cluster/cluster.env
+/artifact/figures/out/

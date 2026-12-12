@@ -1,0 +1,21 @@
+# Full pipeline against four mock engines; no GPU is required.
+# Start Redis first, then run: make smoke
+name: smoke
+trace: tests/data/mini_trace.jsonl
+policy: smetric
+seed: 42
+mode: replay
+replay:
+  # Use a tiny fixed think time so the bundled trace finishes quickly.
+  dispatch_mode: tracets
+  inter_turn_think_s: 0.05
+  request_timeout_s: 30
+model: mock
+redis_url: redis://127.0.0.1:6379/0
+backends:
+  type: mock
+  count: 4
+  prefill_tokens_per_s: 500000
+  decode_tps: 10000
+  gpu_blocks_total: 4096
+output_root: outputs/smoke

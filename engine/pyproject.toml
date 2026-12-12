@@ -1,0 +1,24 @@
+# Pinned ENGINE environment (docs/patches.md, Engine integration):
+# reproducible rebuild = uv sync --project engine --frozen
+#                        -> ssched instances apply --venv engine/.venv
+# Exact versions locked in engine/uv.lock; the ssched patch series in
+# src/ssched/instances/patches/ targets these versions byte-for-byte
+# (post-patch file hashes verified by `ssched instances check`).
+[project]
+name = "ssched-engine"
+version = "0.1.0"
+description = "Pinned vLLM+LMCache+Mooncake engine env for ssched instances"
+requires-python = "==3.12.3"
+dependencies = [
+    "vllm==0.18.1",
+    "lmcache==0.4.4",
+    "mooncake-transfer-engine==0.3.11.post1",
+    "redis>=5.0",
+]
+
+[tool.uv]
+package = false
+# This venv gets patched in place (ssched instances apply). NEVER let it
+# share inodes with the uv cache: a hardlinked install turns any in-place
+# write into silent cache poisoning that leaks into every other venv.
+link-mode = "copy"
